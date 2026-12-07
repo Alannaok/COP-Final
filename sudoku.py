@@ -1,13 +1,13 @@
 import sys
 import pygame
-#from board import Board -- remove after board is pushed   
+from board import Board
 
 CREAM = (253, 244, 231)
 INK   = (43, 38, 36)
 CORAL = (244, 105, 79)
 
 WIDTH, HEIGHT = 540, 640
-DIFFICULTY = {"EASY": 30, "MEDIUM": 40, "HARD": 50}
+DIFFICULTY = {"EASY": "easy", "MEDIUM": "medium", "HARD": "hard"}
 
 pygame.init()
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
